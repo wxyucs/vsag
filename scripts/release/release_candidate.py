@@ -16,8 +16,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from publish_index import PublishError, fetch_release_files  # noqa: E402
 
-REPOSITORY = 'antgroup/vsag'
-REF = 'refs/heads/main'
+REPOSITORY = 'wxyucs/vsag'
+REF = 'refs/heads/rehearsal/3541'
 ALLOWED_ROLES = {'admin', 'maintain'}
 VERSION = re.compile(r'(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)')
 SHA = re.compile(r'[0-9a-fA-F]{40}')
