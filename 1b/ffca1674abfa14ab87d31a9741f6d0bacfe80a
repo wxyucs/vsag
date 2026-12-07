@@ -1,0 +1,19 @@
+tests/python/test_index_operations.py
+  s_ec84f937458eb5::t_7be94afcf3d731 17,19,679-969
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1bffca1674abfa14ab87d31a9741f6d0bacfe80a",
+  "prompts": {},
+  "sessions": {
+    "s_ec84f937458eb5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21169-17b1-78a1-bf37-95e59a1f9750",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}
