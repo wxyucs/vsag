@@ -1,0 +1,19 @@
+docs/agents/ci-routing.md
+  s_ec84f937458eb5::t_2be33e1ad0e6bd 290-293,474-478
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "79a654112d7b08859dc08514e27fe8293c43f9db",
+  "prompts": {},
+  "sessions": {
+    "s_ec84f937458eb5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21169-17b1-78a1-bf37-95e59a1f9750",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}
