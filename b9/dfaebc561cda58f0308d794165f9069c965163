@@ -1,0 +1,30 @@
+tests/scripts/test_checks_policy.py
+  s_3248531dc89b3e::t_fdaf0c3c10910f 42,45-52,410,430,432-433
+tests/scripts/ci_pr_approval.test.cjs
+  s_3248531dc89b3e::t_fdaf0c3c10910f 138-142,182,253,269-297,439-444,449-462,531-548
+tests/scripts/ci_runner_route.test.cjs
+  s_3248531dc89b3e::t_fdaf0c3c10910f 183-186
+.github/workflows/pr-ci.yml
+  s_3248531dc89b3e::t_2eade9aebd1760 335-340,362,365,378-421,429-431,626,631-650,656,713-714,719-721,969-973
+scripts/ci/checks_policy.py
+  s_3248531dc89b3e::t_91094a7946dd71 21-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b9dfaebc561cda58f0308d794165f9069c965163",
+  "prompts": {},
+  "sessions": {
+    "s_3248531dc89b3e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a161c8-51a2-7a01-af0f-657cb33884e9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_fdaf0c3c10910f": 1205
+  }
+}
