@@ -1,0 +1,15 @@
+tests/scripts/ci_team_slot.test.cjs
+  h_15a780b3123207 271-290
+  h_15a780b3123207 291-296
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "badc3b241ce7dcf35f0ee05d259304bfd00cf8f4",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}
