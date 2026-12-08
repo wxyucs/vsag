@@ -1,0 +1,16 @@
+python/pyvsag/_index.py
+  h_15a780b3123207 87
+tests/python/test_index_operations.py
+  h_15a780b3123207 970-1023
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3fe1538999a2309ea655e74b6d472030c9f32913",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}
