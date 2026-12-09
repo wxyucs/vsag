@@ -1,0 +1,27 @@
+.github/workflows/pr-ci-review-dispatch.yml
+  s_946b446ec3a198::t_02ae2846dd382d 415-543
+  s_946b446ec3a198::t_e262d8ced64f3c 599-610
+  s_946b446ec3a198::t_89675dd004f844 412-414
+  s_946b446ec3a198::t_54bf66002a8a5b 544-546,596-598
+  s_946b446ec3a198::t_9f2f94df7a671c 611-613
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7b2665ce944d092e8614fec3d4ecc6b8bd3dd570",
+  "prompts": {},
+  "sessions": {
+    "s_946b446ec3a198": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a216f5-cca9-7e31-a126-cf6d0d540eea",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_02ae2846dd382d": 52,
+    "t_e262d8ced64f3c": 52
+  }
+}
