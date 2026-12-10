@@ -1,0 +1,22 @@
+.github/ci-approval.json
+  s_3248531dc89b3e::t_2a8ddd1e6c6913 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "74435b55ec7ffd21b0de9509c214a632d1e2410d",
+  "prompts": {},
+  "sessions": {
+    "s_3248531dc89b3e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a161c8-51a2-7a01-af0f-657cb33884e9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2a8ddd1e6c6913": 1248
+  }
+}
