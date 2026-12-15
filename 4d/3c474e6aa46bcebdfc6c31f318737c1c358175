@@ -1,0 +1,79 @@
+docs/docs/en/src/advanced/hgraph_mci_companion.md
+  h_15a780b3123207 13-16,57,96,101,236-237,270-273,324,393-394,396,403-404,406,413-481,486,512-521,532,538-541,595,631,675-677
+docs/docs/en/src/resources/index_parameters.md
+  h_15a780b3123207 51
+docs/docs/zh/src/advanced/hgraph_mci_companion.md
+  h_15a780b3123207 13-15,55,88,93,220-221,297,368,371,376-377,379,384-440,444,466-472,482,487-489,496,538,574,607-608
+docs/docs/zh/src/resources/index_parameters.md
+  h_15a780b3123207 47
+examples/cpp/333_feature_hgraph_mci_clique_retirement.cpp
+  h_15a780b3123207 1-151
+examples/cpp/CMakeLists.txt
+  h_15a780b3123207 195-197
+examples/cpp/README.md
+  h_15a780b3123207 104
+src/algorithm/hgraph/hgraph.cpp
+  h_15a780b3123207 919-923
+src/algorithm/hgraph/hgraph.h
+  h_15a780b3123207 643-644,779,1234-1243,1246,1310-1312
+src/algorithm/hgraph/hgraph_add_test.cpp
+  h_15a780b3123207 44,355-468
+src/algorithm/hgraph/hgraph_build.cpp
+  h_15a780b3123207 23,45,681-699,713-724,1192-1198,1353-1354,1358-1363
+src/algorithm/hgraph/hgraph_mci.cpp
+  h_15a780b3123207 24-25,32,43,1033,2271-2439,2449-2462,2758,2773-2791,2795-2796,2800-2806,2811-2824
+src/algorithm/hgraph/hgraph_mci_add.h
+  h_15a780b3123207 86,88-90
+src/algorithm/hgraph/hgraph_mci_parameter_table.h
+  h_15a780b3123207 33,73-74,112-116,161-164,195-202,229-234,300-301,309
+src/algorithm/hgraph/hgraph_mci_test.cpp
+  h_15a780b3123207 33,40,61-66,566-1153,3756-3790
+src/algorithm/hgraph/hgraph_parameter.cpp
+  h_15a780b3123207 247
+src/algorithm/hgraph/hgraph_parameter.h
+  h_15a780b3123207 50
+src/algorithm/hgraph/hgraph_parameter_test.cpp
+  h_15a780b3123207 22,513-548
+src/algorithm/hgraph/hgraph_serialize.cpp
+  h_15a780b3123207 406-410,540-544,1370-1371,1373
+src/algorithm/hgraph/mci_add_candidates.h
+  h_15a780b3123207 1-54
+src/algorithm/mci/mci_seed_clique.h
+  h_15a780b3123207 1-268
+src/datacell/clique_datacell.cpp
+  h_15a780b3123207 21,75-78,86-88,114-116,156-360,385-399,426-429,445-447,459,461-484,511-516,694-709,711,738-751,753-754,828-829,866-867,872-874,914-916,945-948,952-954,962-964
+src/datacell/clique_datacell.h
+  h_15a780b3123207 19,53-54,102,106,108-111,113-115,118-130,135,171-181,243-244,249-250,252-254,339-353,371-384
+src/impl/filter/inner_id_wrapper_filter_test.cpp
+  h_15a780b3123207 124-146
+src/impl/label_table/label_table.cpp
+  h_15a780b3123207 97,233,261,317,344-346
+src/impl/label_table/label_table.h
+  h_15a780b3123207 66,231,275-279,314,341,403-404,486-487,489-490,494,498-500,502-507,532-535,537,605,630,674
+src/impl/label_table/label_table_test.cpp
+  h_15a780b3123207 919-950
+src/impl/searcher/hybrid_mci_searcher.cpp
+  h_15a780b3123207 203-205,207-208,210,351,353,359-384,386-388
+src/impl/searcher/hybrid_mci_searcher_test.cpp
+  h_15a780b3123207 18-19,21,25,178-288
+src/impl/searcher/mci_searcher.cpp
+  h_15a780b3123207 375-387,390
+src/impl/searcher/mci_searcher_test.cpp
+  h_15a780b3123207 92-110,114-117,126,128-144
+src/inner_string_params.h
+  h_15a780b3123207 61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4d3c474e6aa46bcebdfc6c31f318737c1c358175",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_d3b40abded752d": 26
+  }
+}
