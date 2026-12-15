@@ -1,0 +1,14 @@
+tests/scripts/test_checks_policy.py
+  h_15a780b3123207 524-546
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "284b78b4fa31b111ea6ca5e54a35dff3644472f8",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}
