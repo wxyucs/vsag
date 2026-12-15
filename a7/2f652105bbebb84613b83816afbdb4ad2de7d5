@@ -26,6 +26,10 @@ src/factory/stored_param_index_creator_test.cpp
   s_e1a6a2812931be::t_3364664d91000e 1-574
 tools/analyze_index/analyze_index.cpp
   s_e1a6a2812931be::t_a2728addefc920 208-210,223-229,232
+.github/workflows/pr-ci-community.yml
+  h_15a780b3123207 409
+tests/scripts/ci_pr_approval.test.cjs
+  h_15a780b3123207 2350,2382-2383,2399
 ---
 {
   "schema_version": "authorship/3.0.0",
