@@ -1,0 +1,30 @@
+.github/actions/check-lite/action.yml
+  h_15a780b3123207 54,60,62,64,68-69,92-143
+.github/workflows/pr-ci-community.yml
+  h_15a780b3123207 32-34,381-382,384-388,393-420,445-446,448-487,634-635,637,645-646,648-649,651,659-698,732-733,735,742-776,811-816,819-833,836-874,926-942,981-1017,1042-1046,1063,1087-1117,1200-1202,1204-1228,1230-1263,1265-1280,1282-1308
+.github/workflows/pr-ci-team.yml
+  h_15a780b3123207 100-101,103,105-152,963-967,995-1003,1058-1122
+.github/workflows/pr-ci.yml
+  h_15a780b3123207 769-770,772,775-776,778-788,790-847,1143,1195,1628-1912
+docs/agents/ci-routing.md
+  h_15a780b3123207 842-853,867-868
+scripts/check_compatibility.sh
+  h_15a780b3123207 75-129,135,144-145,147-149,152,157,161,164-168
+scripts/ci/pr_test_counts.py
+  h_15a780b3123207 1-880
+tests/scripts/ci_pr_approval.test.cjs
+  h_15a780b3123207 2349-2520
+tests/scripts/test_pr_test_counts.py
+  h_15a780b3123207 1-310
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "662a2deedd90a84d5ac91a0096f6275955e369a8",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}
