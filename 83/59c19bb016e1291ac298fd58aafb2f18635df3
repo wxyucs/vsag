@@ -1,0 +1,36 @@
+README.md
+  h_15a780b3123207 240
+docs/docs/en/src/indexes/hgraph.md
+  h_15a780b3123207 119
+docs/docs/en/src/indexes/pyramid.md
+  h_15a780b3123207 157,257
+docs/docs/en/src/quantization/rabitq_split.md
+  h_15a780b3123207 71
+docs/docs/zh/src/indexes/hgraph.md
+  h_15a780b3123207 106
+docs/docs/zh/src/indexes/pyramid.md
+  h_15a780b3123207 149,244
+docs/docs/zh/src/quantization/rabitq_split.md
+  h_15a780b3123207 70
+examples/cpp/115_index_pyramid_fused_split.cpp
+  h_15a780b3123207 105
+src/algorithm/hgraph/hgraph_parallel_deserialize_test.cpp
+  h_15a780b3123207 950-961,966-968
+src/algorithm/pyramid/pyramid_test.cpp
+  h_15a780b3123207 41,3265-3315,3332,3335-3337
+src/datacell/hgraph_rabitq_fused_datacell.cpp
+  h_15a780b3123207 86
+src/datacell/hgraph_rabitq_fused_datacell_test.cpp
+  h_15a780b3123207 20,114-146,367-372
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8359c19bb016e1291ac298fd58aafb2f18635df3",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}
