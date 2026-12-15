@@ -3,7 +3,7 @@ tests/scripts/ci_team_slot.test.cjs
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.7",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "5d253d25cad12836b3d79b7da59e837ee20a708f",
   "prompts": {},
   "humans": {
