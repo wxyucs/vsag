@@ -1,0 +1,16 @@
+.github/pull_request_template.md
+  h_15a780b3123207 1-29
+tests/scripts/ci_pr_approval.test.cjs
+  h_15a780b3123207 2350-2383,2399
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "260eff026156f88958f7b06a26e113089eb3434b",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}
