@@ -1,0 +1,33 @@
+.github/actions/asan-build-and-test-build-asan-macos-arm64/action.yml
+  h_15a780b3123207 45
+.github/actions/setup-hosted-compiler-cache/action.yml
+  h_15a780b3123207 27-28,40-43,45
+.github/actions/setup-macos-asan-cache/action.yml
+  h_15a780b3123207 5,8,27
+.github/workflows/nightly-ci.yml
+  h_15a780b3123207 145,210,587
+docs/agents/ci-routing.md
+  h_15a780b3123207 523-530
+docs/agents/daily-regression.md
+  h_15a780b3123207 65-69,71-72
+scripts/ci/hosted_cache_policy.cjs
+  h_15a780b3123207 4-6,10-16,21-22,29,37-38,72,86
+tests/scripts/hosted_cache_policy.test.cjs
+  h_15a780b3123207 3-5,13,22-59,79,97,108
+tests/scripts/test_workflow_entries.py
+  h_15a780b3123207 377,391,512-514,518-538
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "36017772864fc052d892694f2ead7546bda356ac",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2c52a28b0bdbd5": 30
+  }
+}
