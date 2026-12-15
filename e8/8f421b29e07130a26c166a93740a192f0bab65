@@ -1,0 +1,14 @@
+.github/ci-approval.json
+  h_15a780b3123207 1-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e88f421b29e07130a26c166a93740a192f0bab65",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}
