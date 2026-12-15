@@ -31,7 +31,7 @@ tests/scripts/test_workflow_entries.py
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.7",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "99a32b2c5d3955f81a23ee264ddf73b1b9858e0c",
   "prompts": {},
   "humans": {
