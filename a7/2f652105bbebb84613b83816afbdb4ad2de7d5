@@ -26,6 +26,10 @@ src/algorithm/pyramid/pyramid.cpp
   s_e1a6a2812931be::t_de450620a74f98 1703-1708
 docs/docs/en/src/resources/analyze_index.md
   s_e1a6a2812931be::t_a7b87e30aca40e 229,278-292
+.github/workflows/pr-ci-community.yml
+  h_15a780b3123207 409
+tests/scripts/ci_pr_approval.test.cjs
+  h_15a780b3123207 2350,2382-2383,2399
 ---
 {
   "schema_version": "authorship/3.0.0",
