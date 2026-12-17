@@ -1,35 +1,31 @@
-src/analyzer/index_inspector.cpp
-  s_e1a6a2812931be::t_84ad0513729c1f 23,28-30,227-228,230-263,318-321,323,412-414,438-442,473-481,890-976
 src/factory/stored_param_index_creator_test.cpp
   s_e1a6a2812931be::t_3364664d91000e 1-574
-src/algorithm/bruteforce/bruteforce.cpp
-  s_e1a6a2812931be::t_a3c660f57321fe 876-879
-src/factory/stored_param_index_creator.cpp
-  s_e1a6a2812931be::t_0daf073839631f 1-315
-src/factory/stored_param_index_creator.h
-  s_e1a6a2812931be::t_c12e0fb33f0721 1-57
-src/algorithm/sindi/sindi.cpp
-  s_e1a6a2812931be::t_cda9cca7dd49ab 1528-1529,1532
-src/analyzer/index_inspector.h
-  s_e1a6a2812931be::t_fffe9802438b5a 25,29-30,62-64,88-110
-tools/analyze_index/analyze_index.cpp
-  s_e1a6a2812931be::t_a2728addefc920 208-210,223-229,232
-src/algorithm/pyramid/pyramid.cpp
-  s_e1a6a2812931be::t_de450620a74f98 1703-1708
-src/analyzer/index_inspector_test.cpp
-  s_e1a6a2812931be::t_c200e83a00ccd7 24-25,27,35,40,43-44,78-111,113-114,124-140,145-157,164-166,230-260,272-352,387-407,409,446-447,449-450,731-736,839-1238
-docs/docs/en/src/resources/analyze_index.md
-  s_e1a6a2812931be::t_a7b87e30aca40e 229,278-292
-src/factory/CMakeLists.txt
-  s_e1a6a2812931be::t_9418b1fab26005 24
+src/analyzer/index_inspector.cpp
+  s_e1a6a2812931be::t_84ad0513729c1f 23,28-30,227-228,230-263,318-321,323,412-414,438-442,473-481,890-976
 src/algorithm/sindi_v2/sindi_v2.cpp
   s_e1a6a2812931be::t_92429a6383093c 2193-2194,2197
+src/factory/CMakeLists.txt
+  s_e1a6a2812931be::t_9418b1fab26005 24
+src/algorithm/sindi/sindi.cpp
+  s_e1a6a2812931be::t_cda9cca7dd49ab 1528-1529,1532
+docs/docs/en/src/resources/analyze_index.md
+  s_e1a6a2812931be::t_a7b87e30aca40e 229,278-292
+src/analyzer/index_inspector.h
+  s_e1a6a2812931be::t_fffe9802438b5a 25,29-30,62-64,88-110
 docs/docs/zh/src/resources/analyze_index.md
   s_e1a6a2812931be::t_3063e1dd6b930a 220,266-277
-.github/workflows/pr-ci-community.yml
-  h_15a780b3123207 409
-tests/scripts/ci_pr_approval.test.cjs
-  h_15a780b3123207 2350,2382-2383,2399
+src/factory/stored_param_index_creator.cpp
+  s_e1a6a2812931be::t_0daf073839631f 1-315
+src/analyzer/index_inspector_test.cpp
+  s_e1a6a2812931be::t_c200e83a00ccd7 24-25,27,35,40,43-44,78-111,113-114,124-140,145-157,164-166,230-260,272-352,387-407,409,446-447,449-450,731-736,839-1238
+src/factory/stored_param_index_creator.h
+  s_e1a6a2812931be::t_c12e0fb33f0721 1-57
+tools/analyze_index/analyze_index.cpp
+  s_e1a6a2812931be::t_a2728addefc920 208-210,223-229,232
+src/algorithm/bruteforce/bruteforce.cpp
+  s_e1a6a2812931be::t_a3c660f57321fe 876-879
+src/algorithm/pyramid/pyramid.cpp
+  s_e1a6a2812931be::t_de450620a74f98 1703-1708
 ---
 {
   "schema_version": "authorship/3.0.0",
