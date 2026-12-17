@@ -1,0 +1,16 @@
+docs/docs/en/src/indexes/hgraph.md
+  h_15a780b3123207 196,273
+docs/docs/zh/src/indexes/hgraph.md
+  h_15a780b3123207 196,273
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1a252ae66b462996c4322e3967c2aed30aedd5e0",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}
