@@ -26,6 +26,10 @@ src/algorithm/sindi_v2/sindi_v2.cpp
   s_e1a6a2812931be::t_92429a6383093c 2193-2194,2197
 docs/docs/zh/src/resources/analyze_index.md
   s_e1a6a2812931be::t_3063e1dd6b930a 220,266-277
+.github/workflows/pr-ci-community.yml
+  h_15a780b3123207 409
+tests/scripts/ci_pr_approval.test.cjs
+  h_15a780b3123207 2350,2382-2383,2399
 ---
 {
   "schema_version": "authorship/3.0.0",
