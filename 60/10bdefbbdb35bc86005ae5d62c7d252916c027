@@ -1,0 +1,29 @@
+docs/agents/ci-routing.md
+  s_3248531dc89b3e::t_e27d92efd9c1c2 14-16
+tests/scripts/ci_runner_route.test.cjs
+  s_3248531dc89b3e::t_e27d92efd9c1c2 83,116,120,124,128
+  s_3248531dc89b3e::t_649461b4d40197 13-16,18-19,22-23,43,45,79-82,101-115,117-119,121-123,125-127,131,135,141-142
+  s_3248531dc89b3e::t_2200891f8cdcf8 129-130
+.github/workflows/pr-ci.yml
+  s_3248531dc89b3e::t_e27d92efd9c1c2 683-707
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6010bdefbbdb35bc86005ae5d62c7d252916c027",
+  "prompts": {},
+  "sessions": {
+    "s_3248531dc89b3e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a161c8-51a2-7a01-af0f-657cb33884e9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_649461b4d40197": 1291,
+    "t_e27d92efd9c1c2": 1291
+  }
+}
