@@ -1,5 +1,5 @@
 src/algorithm/hgraph/hgraph_search.cpp
-  h_15a780b3123207 285-324,519-521,523-525,530-532,594-600,682-684,972-986,1644-1649,1750-1770
+  s_946b446ec3a198::t_cc296b2de786f4 285-324,519-521,523-525,530-532,594-600,682-684,972-986,1644-1649,1750-1770
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -9,6 +9,16 @@ src/algorithm/hgraph/hgraph_search.cpp
   "humans": {
     "h_15a780b3123207": {
       "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_946b446ec3a198": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a216f5-cca9-7e31-a126-cf6d0d540eea",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
     }
   }
 }
