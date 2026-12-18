@@ -1,0 +1,40 @@
+.github/scripts/validate-doc-schemas.mjs
+  s_946b446ec3a198::t_bacf6f6b6f1e12 1-1362
+.github/workflows/maintenance.yml
+  s_c5978017ac62fc::t_351d44ad72fce8 71-75
+.github/scripts/check-docs.mjs
+  s_c5978017ac62fc::t_582e7f9fd6095a 5-7,70,1125-1131,1138-1140,1166
+.github/scripts/check-docs.test.mjs
+  s_c5978017ac62fc::t_72ef9d3f6b0aa2 103,477-516
+.github/actions/check-docs/action.yml
+  s_946b446ec3a198::t_2553e7b63431a0 6,9-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ba24d4059fb95abda0a09f157a84742708999759",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_946b446ec3a198": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a216f5-cca9-7e31-a126-cf6d0d540eea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    },
+    "s_c5978017ac62fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a230d8-0366-7623-b5e7-b35ca8e041da",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}
