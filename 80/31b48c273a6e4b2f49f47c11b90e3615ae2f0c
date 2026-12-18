@@ -1,0 +1,28 @@
+.github/scripts/generate-llms-txt.test.mjs
+  h_15a780b3123207 597-598,601,603-609
+.github/scripts/validate-doc-schemas.mjs
+  h_15a780b3123207 744,922
+.github/scripts/validate-doc-schemas.test.mjs
+  h_15a780b3123207 74-80,98-99
+docs/blog/en/theme/head.hbs
+  h_15a780b3123207 336
+docs/blog/zh/theme/head.hbs
+  h_15a780b3123207 336
+docs/docs/en/theme/head.hbs
+  h_15a780b3123207 336
+docs/docs/zh/theme/head.hbs
+  h_15a780b3123207 336
+docs/schemas/hgraph.schema.json
+  h_15a780b3123207 39,46,80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8031b48c273a6e4b2f49f47c11b90e3615ae2f0c",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}
