@@ -6,8 +6,10 @@
   h_15a780b3123207 100-101,103,137-152,154-164,975-979,1007-1015,1070-1134
 .github/workflows/pr-ci.yml
   h_15a780b3123207 769-770,772,775-776,778-788,790-847,1143,1195,1628-1641,1643-1795,1797,1804-1911,1918-1924
+  s_946b446ec3a198::t_1c31c0e168a9ee 769-770,772,775-776,778-788,790-847,1143,1195,1628-1641,1643-1795,1797,1804-1911,1918-1924
 docs/agents/ci-routing.md
   h_15a780b3123207 842-843,845,853-855,858,872-873
+  s_946b446ec3a198::t_f8952f798aa199 842-843,845,853-855,858,872-873
 scripts/check_compatibility.sh
   h_15a780b3123207 75-129,135,144-145,147-149,152,157,161,164-168
 scripts/ci/pr_test_counts.py
@@ -25,6 +27,16 @@ tests/scripts/test_pr_test_counts.py
   "humans": {
     "h_15a780b3123207": {
       "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_946b446ec3a198": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a216f5-cca9-7e31-a126-cf6d0d540eea",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
     }
   }
 }
