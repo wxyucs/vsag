@@ -1,27 +1,11 @@
-README.md
-  h_15a780b3123207 240
-docs/docs/en/src/indexes/hgraph.md
-  h_15a780b3123207 119
-docs/docs/en/src/indexes/pyramid.md
-  h_15a780b3123207 157,257
 docs/docs/en/src/quantization/rabitq_split.md
-  h_15a780b3123207 71
-docs/docs/zh/src/indexes/hgraph.md
-  h_15a780b3123207 106
-docs/docs/zh/src/indexes/pyramid.md
-  h_15a780b3123207 149,244
+  s_0b1fd980ca1226::t_8535da94052f03 71
 docs/docs/zh/src/quantization/rabitq_split.md
-  h_15a780b3123207 70
-examples/cpp/115_index_pyramid_fused_split.cpp
-  h_15a780b3123207 105
-src/algorithm/hgraph/hgraph_parallel_deserialize_test.cpp
-  h_15a780b3123207 950-961,966-968
-src/algorithm/pyramid/pyramid_test.cpp
-  h_15a780b3123207 41,3265-3315,3332,3335-3337
+  s_0b1fd980ca1226::t_4506f847dc2157 70
 src/datacell/hgraph_rabitq_fused_datacell.cpp
-  h_15a780b3123207 86
+  s_946b446ec3a198::t_609dace7c9846d 86
 src/datacell/hgraph_rabitq_fused_datacell_test.cpp
-  h_15a780b3123207 20,114-146,367-372
+  s_946b446ec3a198::t_fae2a3dceb061f 20,114-146,367-372
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -31,6 +15,24 @@ src/datacell/hgraph_rabitq_fused_datacell_test.cpp
   "humans": {
     "h_15a780b3123207": {
       "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_0b1fd980ca1226": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28865-e603-7cd0-8d18-df14b488d405",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    },
+    "s_946b446ec3a198": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a216f5-cca9-7e31-a126-cf6d0d540eea",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
     }
   }
 }
