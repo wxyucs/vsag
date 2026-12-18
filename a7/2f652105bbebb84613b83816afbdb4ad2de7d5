@@ -26,6 +26,10 @@ src/algorithm/bruteforce/bruteforce.cpp
   s_e1a6a2812931be::t_a3c660f57321fe 876-879
 src/algorithm/pyramid/pyramid.cpp
   s_e1a6a2812931be::t_de450620a74f98 1703-1708
+.github/workflows/pr-ci-community.yml
+  h_15a780b3123207 409
+tests/scripts/ci_pr_approval.test.cjs
+  h_15a780b3123207 2350,2382-2383,2399
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -38,6 +42,14 @@ src/algorithm/pyramid/pyramid.cpp
     }
   },
   "sessions": {
+    "s_946b446ec3a198": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a216f5-cca9-7e31-a126-cf6d0d540eea",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    },
     "s_e1a6a2812931be": {
       "agent_id": {
         "tool": "github-copilot",
