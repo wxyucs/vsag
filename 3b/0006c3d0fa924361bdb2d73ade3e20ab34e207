@@ -1,0 +1,16 @@
+docs/docs/en/src/advanced/extra_info.md
+  h_15a780b3123207 46,260-261,267
+docs/docs/zh/src/advanced/extra_info.md
+  h_15a780b3123207 46,260-261,267
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3b0006c3d0fa924361bdb2d73ade3e20ab34e207",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+scripts/ci/checks_policy.py
+  h_15a780b3123207 66-124,131,166
+tests/scripts/test_checks_policy.py
+  h_15a780b3123207 505-609
+tests/scripts/test_simd_check_selection.py
+  h_15a780b3123207 234-264,268-276
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a1b46ab5dd7fae805e29fab969baed59981ddffe",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}

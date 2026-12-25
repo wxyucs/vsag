@@ -1,0 +1,48 @@
+.github/scripts/check-docs.mjs
+  h_15a780b3123207 13-14,16
+.github/scripts/check-docs.test.mjs
+  h_15a780b3123207 47,49-50,52
+docs/docs/en/book.toml
+  h_15a780b3123207 11
+docs/docs/en/src/README.md
+  h_15a780b3123207 1-7,10-33,35-38,40,42,44-63,65,67,69-73
+docs/docs/en/src/SUMMARY.md
+  h_15a780b3123207 3,5,8,10,13-14,16-17,22,24,26,31,33-34,36-42,45-84,86-95,101-102
+docs/docs/en/src/advanced/calc_distance_by_id.md
+  h_15a780b3123207 121
+docs/docs/en/src/guide/core_concepts.md
+  h_15a780b3123207 1-181
+docs/docs/en/src/guide/installation.md
+  h_15a780b3123207 1-7,10-16,18,20,23,26,28-29,31,33,36,39-55,57,59-64,66,68,71-72,75,77-86,89-93,96-108,110,112,114-121,123-130,132,134-137
+docs/docs/en/src/guide/quickstart.md
+  h_15a780b3123207 211
+docs/docs/en/src/resources/faq.md
+  h_15a780b3123207 201
+docs/docs/zh/book.toml
+  h_15a780b3123207 11
+docs/docs/zh/src/README.md
+  h_15a780b3123207 1-6,8,10,12-18,20,22,24-31,33,35-38,40,42,44-63,65-73
+docs/docs/zh/src/SUMMARY.md
+  h_15a780b3123207 3,5,8,10,13-14,16-17,22,24,26,31,33-34,36-42,45-84,86-95,101-102
+docs/docs/zh/src/advanced/calc_distance_by_id.md
+  h_15a780b3123207 113
+docs/docs/zh/src/guide/core_concepts.md
+  h_15a780b3123207 1-181
+docs/docs/zh/src/guide/installation.md
+  h_15a780b3123207 1-7,10-18,20,26-33,39,41,43,45-49,51,53-55,57,59-61,64-66,68,70-73,75,77-84,86,89-90,92-93,96-108,110-123,126-129,132,134-137
+docs/docs/zh/src/guide/quickstart.md
+  h_15a780b3123207 211
+docs/docs/zh/src/resources/faq.md
+  h_15a780b3123207 196
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f1f7c462135db4c93fcd65fdbde00db89981d975",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}

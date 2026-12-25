@@ -1,0 +1,39 @@
+src/impl/thread_pool/default_thread_pool.cpp
+  h_15a780b3123207 18,20-22,264-282,288-336,340-342,344-347,349,351,357-358,360,362,398,406,409,412,415,424-428,430-441,451-452,457-466,470-476,478-487,489-495,498-502,508-520
+  s_13a4e2e19165fb::t_38a28da9355ea1 19,23,29-36,40-41,45,49-61,65-263,283-287,337-339,343,348,350,352-356,359,361,363-397,399-405,407-408,410-411,413-414,416-419,429,446,467-469,477,488,496-497,503
+tests/python/test_analyze_cli.py
+  h_15a780b3123207 2864-2912
+  h_15a780b3123207 2862-2863
+src/impl/thread_pool/default_thread_pool_test.cpp
+  h_15a780b3123207 18-21,24-26,31-34,37-43,48-53,55-57,60-63,211-220,222-229,231-257,259-261
+  s_13a4e2e19165fb::t_65554db368984d 22-23,35-36,44-47,54,58-59,66,70,73-78,83-91,95-99,101-155,157-207,209-210,264-309,311-341
+python/pyvsag/_lib.py
+  h_15a780b3123207 86-88,91-93
+  s_13a4e2e19165fb::t_1fb14c102bd8b5 89-90
+src/impl/thread_pool/default_thread_pool.h
+  h_15a780b3123207 18-19,22-26,36-44,48,64-73,82-87
+  s_13a4e2e19165fb::t_6d16e7ffd1d7f5 60-62,74-81
+cmake/VSAGPythonBindings.cmake
+  s_13a4e2e19165fb::t_b15edade248faf 17-20,52-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "82946090887e3e899db7c0ca79a1d55e2d2bfe13",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_13a4e2e19165fb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23629-c751-71c3-902c-71fb644d055b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}

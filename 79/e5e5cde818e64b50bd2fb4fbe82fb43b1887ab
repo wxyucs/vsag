@@ -1,0 +1,16 @@
+docs/docs/en/src/api/typescript.md
+  h_15a780b3123207 81
+docs/docs/zh/src/api/typescript.md
+  h_15a780b3123207 81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "79e5e5cde818e64b50bd2fb4fbe82fb43b1887ab",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}

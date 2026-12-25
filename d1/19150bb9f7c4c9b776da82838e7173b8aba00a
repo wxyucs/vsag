@@ -1,0 +1,14 @@
+src/algorithm/sindi_v2/sindi_v2_parallel_search_test.cpp
+  h_15a780b3123207 169-170,175-176,281-285,290-298,301,337,384
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d119150bb9f7c4c9b776da82838e7173b8aba00a",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}

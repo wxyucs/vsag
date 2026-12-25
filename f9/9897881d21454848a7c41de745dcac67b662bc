@@ -1,0 +1,258 @@
+.github/scripts/check-docs.mjs
+  s_0b1fd980ca1226::t_73e0d618c98aa7 26-31
+  s_7341eac253bac7::t_5d2d8318880aea 26-31
+.github/scripts/check-docs.test.mjs
+  s_0b1fd980ca1226::t_90b882f38d8765 47,62-67
+  s_7341eac253bac7::t_fb819167f355da 47,62-67
+docs/README.md
+  s_946b446ec3a198::t_13480b0a0ae984 22-25,40-43
+  s_c5978017ac62fc::t_7a31ad9f074696 22-25,40-43
+docs/agents/docs-map.md
+  s_946b446ec3a198::t_e5e4eb06c6bed9 96
+  s_c5978017ac62fc::t_cc726d2da0d766 96
+docs/docs/en/book.toml
+  s_0b1fd980ca1226::t_1450c228a626b2 23-37
+  s_7341eac253bac7::t_358d1db3cab156 23-37
+docs/docs/en/src/README.md
+  s_0b1fd980ca1226::t_820f4ab80a4863 37,54-56
+  s_c5978017ac62fc::t_d79c92840f9d0e 37,54-56
+docs/docs/en/src/SUMMARY.md
+  s_0b1fd980ca1226::t_867d5a194044e5 25-26,28-29
+  s_7341eac253bac7::t_efd870649b3386 25-26,28-29
+docs/docs/en/src/api/index_class.md
+  s_0b1fd980ca1226::t_0e26cd15144ece 111,264,325
+  s_7341eac253bac7::t_95dee7470cf64d 111,264,325
+docs/docs/en/src/api/resource.md
+  s_0b1fd980ca1226::t_31e2c4f0252f78 9-10
+  s_7341eac253bac7::t_336ad12124376a 9-10
+docs/docs/en/src/api/search.md
+  s_0b1fd980ca1226::t_e7c443f7edc0a5 170
+  s_7341eac253bac7::t_b31bf649633a98 170
+docs/docs/en/src/api/types.md
+  s_0b1fd980ca1226::t_14d1a04ccf34dc 130,221
+  s_7341eac253bac7::t_2c55e9da796d66 130,221
+docs/docs/en/src/development/new_index_checklist.md
+  s_946b446ec3a198::t_1177687e4637d4 109
+  s_7341eac253bac7::t_6554dd2000b342 109
+docs/docs/en/src/guide/core_concepts.md
+  s_946b446ec3a198::t_f3c865edcfded9 28
+  s_c5978017ac62fc::t_7c97cdab0076d4 28
+docs/docs/en/src/guide/pyvsag.md
+  s_0b1fd980ca1226::t_7dd5bfd167a9b1 187,213,252-253,317
+  s_c5978017ac62fc::t_03e79a064b1bf2 187,213,252-253,317
+docs/docs/en/src/quantization/fp16_bf16.md
+  s_0b1fd980ca1226::t_80453a11745ba5 87
+  s_7341eac253bac7::t_03b30f85dbccd1 87
+docs/docs/en/src/quantization/fp32.md
+  s_0b1fd980ca1226::t_cd9cc8ced9e2e7 20,61
+  s_7341eac253bac7::t_f72cff9bf12964 20,61
+docs/docs/en/src/resources/autotune_api_v1.md
+  s_946b446ec3a198::t_f4d002cee3de55 1-7,10,36,492,494,497-499,507,511-513,527
+  s_7341eac253bac7::t_66c88edf4e1f07 1-7,10,36,492,494,497-499,507,511-513,527
+docs/docs/en/src/resources/community.md
+  s_946b446ec3a198::t_ea1848e27109d5 30
+  s_7341eac253bac7::t_6cd16d80b4882c 30
+docs/docs/en/src/resources/faq.md
+  s_946b446ec3a198::t_06dbadc73755a9 39,86
+  s_7341eac253bac7::t_d0f774055fcef5 39,86
+docs/docs/en/src/resources/related_projects.md
+  s_946b446ec3a198::t_a75be4fe38d0bf 23
+  s_7341eac253bac7::t_d3231d676a0468 23
+docs/docs/en/src/resources/release_notes.md
+  s_946b446ec3a198::t_3f3a918a0a1374 52-53,55
+  s_7341eac253bac7::t_93daaa7cb4c17b 52-53,55
+docs/docs/en/src/resources/release_notes/v1.0.md
+  s_946b446ec3a198::t_760d17fffdfbc1 129
+  s_7341eac253bac7::t_e6776eff726826 129
+docs/docs/en/src/scenarios/disk_search.md
+  s_946b446ec3a198::t_e29acf148bf068 37,269
+  s_c5978017ac62fc::t_89beab1c654c4b 37,269
+docs/docs/en/src/scenarios/index_lifecycle.md
+  s_946b446ec3a198::t_cc7148e1f7a6fa 223,280
+  s_c5978017ac62fc::t_7ef3ea66298743 223,280
+docs/docs/en/src/scenarios/persistence.md
+  s_946b446ec3a198::t_fb7d335b198b61 374,381
+  s_c5978017ac62fc::t_8fd68edc50e4df 374,381
+docs/docs/en/src/tuning/autotune_and_eval.md
+  s_946b446ec3a198::t_28a64914087088 1-6,8,10,12-17,19,21,23,25-29,31,33-58,61-63,65,67,70-72,75-89,91,97-99,101,104,108,110,112-115,117,120-121,124,126,128,130-133,135-156,159,161,163-164,166,168,174-175,179,182,184,186,188,191-193,196,198-228,230-293,296-300,302,304-316,319-320,323,325-327,329,331-334
+  s_7341eac253bac7::t_115b15853d8cd9 1-6,8,10,12-17,19,21,23,25-29,31,33-58,61-63,65,67,70-72,75-89,91,97-99,101,104,108,110,112-115,117,120-121,124,126,128,130-133,135-156,159,161,163-164,166,168,174-175,179,182,184,186,188,191-193,196,198-228,230-293,296-300,302,304-316,319-320,323,325-327,329,331-334
+docs/docs/en/src/tuning/diagnostics.md
+  s_946b446ec3a198::t_c63e3d147f25d3 1-6,8,10,12-17,19,21-27,29,31,33,35-40,42-86,90,92,94,96,98,100,102-103,105-106,108-109,111-113,116,118-138,140-145,148-158,160-168,171,173-179,181,183-189,191,193,195,197-215,218,220,222,224,226-245,248,250,252,254-261,263,265,267,269,271-273,275-286,288-312,314,316,318,320-330,332-371,373,375-381,383-386
+docs/docs/en/src/tuning/runtime_integration.md
+  s_946b446ec3a198::t_3bc9ff6fab6f77 1-387
+  s_7341eac253bac7::t_a00ece3bb77e5e 1-6,8,10,12-19,21,23,25-26,28-44,46-57,59-68,72-124,127-128,130,132,134-139,141-143,145-147,150-152,154-158,161-162,171-172,174-175,182,186-190,199-215,218-219,221,223-227,229-301,304-307,309,311-315,317-333,335-350,352,354,357-360,363,365-370,372,374,376-379,381,383-387
+docs/docs/en/src/tuning/selection_guide.md
+  s_0b1fd980ca1226::t_138e632b663459 1-211
+docs/docs/zh/book.toml
+  s_0b1fd980ca1226::t_8588c741b47253 23-37
+  s_7341eac253bac7::t_88b18a4abc6db9 23-37
+docs/docs/zh/src/README.md
+  s_0b1fd980ca1226::t_f3e3b81beccf08 37,54-56
+  s_c5978017ac62fc::t_6ad1fded1a41f2 37,54-56
+docs/docs/zh/src/SUMMARY.md
+  s_0b1fd980ca1226::t_e6587454a6ab99 25-26,28-29
+  s_7341eac253bac7::t_229738cd2d9098 25-26,28-29
+docs/docs/zh/src/api/index_class.md
+  s_0b1fd980ca1226::t_42a565411be97a 109,257,316
+  s_7341eac253bac7::t_1b3f0666dc5fc3 109,257,316
+docs/docs/zh/src/api/resource.md
+  s_0b1fd980ca1226::t_be8e8aa73974c2 9-10
+  s_7341eac253bac7::t_8621174c649f72 9-10
+docs/docs/zh/src/api/search.md
+  s_0b1fd980ca1226::t_980a85e9aa500c 157
+  s_7341eac253bac7::t_889b708f26287c 157
+docs/docs/zh/src/api/types.md
+  s_0b1fd980ca1226::t_92e688b956b248 128,216
+  s_7341eac253bac7::t_53ade86a9f9a0b 128,216
+docs/docs/zh/src/development/new_index_checklist.md
+  s_946b446ec3a198::t_45c37c69194efc 101
+  s_7341eac253bac7::t_b99d1bc25b0ab0 101
+docs/docs/zh/src/guide/core_concepts.md
+  s_946b446ec3a198::t_93712a3e3a9b60 28
+  s_c5978017ac62fc::t_ed9de6906b27ee 28
+docs/docs/zh/src/guide/pyvsag.md
+  s_0b1fd980ca1226::t_ce570387bea9e0 164,187,224,280
+  s_c5978017ac62fc::t_04ebadd96b26e1 164,187,224,280
+docs/docs/zh/src/quantization/fp16_bf16.md
+  s_0b1fd980ca1226::t_c43ca0116161d6 81
+  s_7341eac253bac7::t_cfcd68e1427d76 81
+docs/docs/zh/src/quantization/fp32.md
+  s_0b1fd980ca1226::t_3a2bb978564510 16,56
+  s_7341eac253bac7::t_a7bd5a3277d30f 16,56
+docs/docs/zh/src/resources/autotune_api_v1.md
+  s_946b446ec3a198::t_8bf7c123ebfee3 1-7,10-13,35,469,471,474-476,479-481,484,488-490,493-494,496,498,502-503
+  s_7341eac253bac7::t_5a9d77819e6436 1-7,10-13,35,469,471,474-476,479-481,484,488-490,493-494,496,498,502-503
+docs/docs/zh/src/resources/community.md
+  s_946b446ec3a198::t_42cb9b9fa88f0b 25
+  s_7341eac253bac7::t_2df03f247b54df 25
+docs/docs/zh/src/resources/faq.md
+  s_946b446ec3a198::t_bc8556285ff064 37,82
+  s_7341eac253bac7::t_d435c788f04855 37,82
+docs/docs/zh/src/resources/related_projects.md
+  s_946b446ec3a198::t_eb279942af3622 17
+  s_7341eac253bac7::t_8353e88e17a750 17
+docs/docs/zh/src/resources/release_notes.md
+  s_946b446ec3a198::t_12f1ed6b0f638f 53-54,56
+  s_7341eac253bac7::t_200cc5e8be8f8f 53-54,56
+docs/docs/zh/src/resources/release_notes/v1.0.md
+  s_946b446ec3a198::t_787e81ba3ed418 107
+  s_7341eac253bac7::t_ab57a8039919af 107
+docs/docs/zh/src/resources/research_papers.md
+  s_946b446ec3a198::t_bf5d196608d5f1 13
+  s_7341eac253bac7::t_340a006c0a59b3 13
+docs/docs/zh/src/scenarios/disk_search.md
+  s_946b446ec3a198::t_8bcd528c21d441 37,269
+  s_c5978017ac62fc::t_02d3792088f03c 37,269
+docs/docs/zh/src/scenarios/index_lifecycle.md
+  s_946b446ec3a198::t_1c2d1f8b997433 221,278
+  s_c5978017ac62fc::t_a249e179c00c3a 221,278
+docs/docs/zh/src/scenarios/persistence.md
+  s_946b446ec3a198::t_0c719030d629dc 375,382
+  s_c5978017ac62fc::t_38f9a4c3bc0d61 375,382
+docs/docs/zh/src/tuning/autotune_and_eval.md
+  s_946b446ec3a198::t_a03f5ed2f259d3 1-6,8,10,12-17,19,21,23,25-29,31,33-58,61-63,65,67,70-72,75-89,91,97-99,101,104,108,110,112-115,117,120-121,124,126,128,130-133,135-156,159,161,163-164,166,168,174-175,179,182,184,186,188,191-193,196,198-228,230-293,296-300,302,304-316,319-320,323,325-327,329,331-334
+  s_7341eac253bac7::t_750fb97cc3a43d 1-6,8,10,12-17,19,21,23,25-29,31,33-58,61-63,65,67,70-72,75-89,91,97-99,101,104,108,110,112-115,117,120-121,124,126,128,130-133,135-156,159,161,163-164,166,168,174-175,179,182,184,186,188,191-193,196,198-228,230-293,296-300,302,304-316,319-320,323,325-327,329,331-334
+docs/docs/zh/src/tuning/diagnostics.md
+  s_946b446ec3a198::t_d9b7ed65a91f45 1-6,8,10,12-17,19,21-27,29,31,33,35,37-38,40,42-46,49-86,90,92,94,96,98,100,102-103,105-106,108-109,111-113,116,118,120-145,148-149,151-152,154-168,171,173-179,181,183-189,191,193,195,197-215,218,220,222,224-243,246,248,250,252-259,261,263,265,267-269,271-282,284-307,310,312,314-326,328-366,369,371-375,377,379-382
+docs/docs/zh/src/tuning/runtime_integration.md
+  s_946b446ec3a198::t_e836f79f868f53 1-6,8,10,12-19,21,23,25-124,127,129,131,133-138,140-142,144-214,217,219,221-225,227-299,302-304,306,308-312,314-330,332-347,349,351,354-357,360,362-367,369,371,373-376,378,380-384
+  s_7341eac253bac7::t_480dccd383bab7 1-6,8,10,12-19,21,23,25-26,28-44,46-57,59-68,72-124,127,129,131,133-138,140-142,144-146,149-151,153-157,160-161,170-171,173-174,181,185-189,198-214,217,219,221-225,227-299,302-304,306,308-312,314-330,332-347,349,351,354-357,360,362-367,369,371,373-376,378,380-384
+docs/docs/zh/src/tuning/selection_guide.md
+  s_0b1fd980ca1226::t_763a21869fae38 1-6,8,10,12-16,18,20,22-31,33,35,37,39-43,45,47,49-55,57,59,61,63,65,67-73,75,77,79-82,84,86,88-91,93,95-100,102,104,106,108-112,114-117,119-131,133-211
+tests/python/test_analyze_report.py
+  s_946b446ec3a198::t_9946c5aaf0a17e 420
+tools/README.md
+  s_946b446ec3a198::t_f79fc6a06ded70 8-11,13
+  s_c5978017ac62fc::t_233569e634c478 8-11,13
+tools/analyze_index/README.md
+  s_946b446ec3a198::t_406b34e12a1330 19-22
+  s_c5978017ac62fc::t_09f563852c601e 19-22
+tools/analyze_index/README_zh.md
+  s_946b446ec3a198::t_c3e6b8103fbcef 16-19
+  s_c5978017ac62fc::t_2b5ca840b75b46 16-19
+tools/autotune/README.md
+  s_946b446ec3a198::t_3949cf307017c5 7,9,12-13
+  s_c5978017ac62fc::t_70e3c6fd8f71b7 7,9,12-13
+tools/autotune/README_zh.md
+  s_946b446ec3a198::t_5f6397f22db7fd 7,9,12-13
+  s_c5978017ac62fc::t_501091ddf34df4 7,9,12-13
+tools/check_compatibility/README.md
+  s_946b446ec3a198::t_709e37bca148cc 5-8
+  s_c5978017ac62fc::t_0b420f61b96fe8 5-8
+tools/check_compatibility/README_zh.md
+  s_946b446ec3a198::t_86fa3f8a2a2822 5-8
+  s_c5978017ac62fc::t_3d01007ef02a2c 5-8
+tools/eval/README.md
+  s_946b446ec3a198::t_d3477ca2e5f541 2,5-6,9-11,17-20,22-23
+  s_c5978017ac62fc::t_71a0669d834697 2,5-6,9-11,17-20,22-23
+tools/eval/README_zh.md
+  s_946b446ec3a198::t_f9d5b460ddaf17 5-8,10-11
+  s_c5978017ac62fc::t_22e3f7fa0f6a3f 5-8,10-11
+docs/docs/en/src/advanced/quantization_transform.md
+  s_7341eac253bac7::t_653878738fc593 62,201
+docs/docs/en/src/indexes/brute_force.md
+  s_7341eac253bac7::t_ee41e2e3708aa0 209
+docs/docs/en/src/indexes/hgraph.md
+  s_7341eac253bac7::t_9ed268c8788b4f 202
+docs/docs/en/src/indexes/pyramid.md
+  s_7341eac253bac7::t_382ffa5e064d88 616
+docs/docs/en/src/resources/index_parameters.md
+  s_7341eac253bac7::t_70a5812f7848cc 292
+docs/docs/en/src/resources/research_papers.md
+  s_7341eac253bac7::t_f430eaab355050 32
+docs/docs/zh/src/advanced/quantization_transform.md
+  s_7341eac253bac7::t_97e409377094d8 53,186
+docs/docs/zh/src/indexes/brute_force.md
+  s_7341eac253bac7::t_61473b56895d34 191
+docs/docs/zh/src/indexes/hgraph.md
+  s_7341eac253bac7::t_ec831f6bbd380d 202
+docs/docs/zh/src/indexes/pyramid.md
+  s_7341eac253bac7::t_8837f921357912 586
+docs/docs/zh/src/resources/index_parameters.md
+  s_7341eac253bac7::t_195fcb042e43b6 273
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f99897881d21454848a7c41de745dcac67b662bc",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_0b1fd980ca1226": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28865-e603-7cd0-8d18-df14b488d405",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    },
+    "s_7341eac253bac7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0ae6a-4899-7581-9989-f29c7b366caf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    },
+    "s_946b446ec3a198": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a216f5-cca9-7e31-a126-cf6d0d540eea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    },
+    "s_c5978017ac62fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a230d8-0366-7623-b5e7-b35ca8e041da",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+.github/scripts/check-docs.mjs
+  s_0b1fd980ca1226::t_fca3d8f30dcc44 18-23
+.github/scripts/check-docs.test.mjs
+  s_0b1fd980ca1226::t_9142939c36ae51 47,54-59
+docs/docs/en/book.toml
+  s_0b1fd980ca1226::t_59c6280e485c1b 12-14
+docs/docs/en/src/README.md
+  s_0b1fd980ca1226::t_d1bddf1b8177c8 26-28,35,49-50
+docs/docs/en/src/SUMMARY.md
+  s_0b1fd980ca1226::t_2205906c02290b 12-14,17-18
+docs/docs/en/src/api/index_class.md
+  s_0b1fd980ca1226::t_1b5f9ebe7fc53f 189,217,227,230
+docs/docs/en/src/api/search.md
+  s_0b1fd980ca1226::t_cea153ad458e81 171,241
+docs/docs/en/src/development/new_index_checklist.md
+  s_946b446ec3a198::t_555bfe540067dd 120
+docs/docs/en/src/guide/core_concepts.md
+  s_946b446ec3a198::t_49914421b974fa 93
+docs/docs/en/src/resources/faq.md
+  s_946b446ec3a198::t_2e1e7b79bc0887 202
+docs/docs/zh/book.toml
+  s_0b1fd980ca1226::t_2d3556b413833e 12-14
+docs/docs/zh/src/README.md
+  s_0b1fd980ca1226::t_45cdb193811094 26-28,35,49-50
+docs/docs/zh/src/SUMMARY.md
+  s_0b1fd980ca1226::t_70e3fb4ec5a60b 12-14,17-18
+docs/docs/zh/src/api/index_class.md
+  s_0b1fd980ca1226::t_23a7f81b5cc276 184,212,222,225
+docs/docs/zh/src/api/search.md
+  s_0b1fd980ca1226::t_adfcc4fa66d439 158,225
+docs/docs/zh/src/development/new_index_checklist.md
+  s_946b446ec3a198::t_7503dfeecbb5c1 110
+docs/docs/zh/src/guide/core_concepts.md
+  s_946b446ec3a198::t_8ca95a8cac892d 93
+docs/docs/zh/src/resources/faq.md
+  s_946b446ec3a198::t_d1c40dcd69a69e 196
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "638ecf8360d712b3d642b9971523107b4a84b1e9",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_0b1fd980ca1226": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28865-e603-7cd0-8d18-df14b488d405",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    },
+    "s_946b446ec3a198": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a216f5-cca9-7e31-a126-cf6d0d540eea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}

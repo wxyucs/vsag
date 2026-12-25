@@ -1,0 +1,21 @@
+.github/scripts/check-doc-snippets.test.mjs
+  s_ec84f937458eb5::t_f91f87ec43de64 2,44-46,92-95,230-267
+tests/python/test_doc_quickstart_snippets.py
+  s_ec84f937458eb5::t_128ccec864d9d6 105-106,120-121,139-140
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8a379e3aeeb9d467ad45857a462012165ac50211",
+  "prompts": {},
+  "sessions": {
+    "s_ec84f937458eb5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21169-17b1-78a1-bf37-95e59a1f9750",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}

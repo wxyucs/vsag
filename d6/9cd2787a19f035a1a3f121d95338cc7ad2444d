@@ -1,0 +1,24 @@
+cmake/VSAGPythonBindings.cmake
+  h_15a780b3123207 47
+python/pyvsag/_lib.py
+  h_15a780b3123207 86-89
+src/impl/thread_pool/default_thread_pool.cpp
+  h_15a780b3123207 18-21,44-135,140-155,165-166,171-213,218-230
+src/impl/thread_pool/default_thread_pool.h
+  h_15a780b3123207 18-19,22-26,36-44,48,61-86
+src/impl/thread_pool/default_thread_pool_test.cpp
+  h_15a780b3123207 18-24,29-51,98-149
+tests/python/test_analyze_cli.py
+  h_15a780b3123207 2250-2251,2864-2912
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d69cd2787a19f035a1a3f121d95338cc7ad2444d",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}

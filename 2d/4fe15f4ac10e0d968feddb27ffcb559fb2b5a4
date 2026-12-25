@@ -1,0 +1,35 @@
+.github/scripts/generate-llms-txt.test.mjs
+  s_13a4e2e19165fb::t_78a68a010dcce6 13,15,403,436-500
+docs/blog/en/theme/head.hbs
+  s_13a4e2e19165fb::t_173e0471ee6032 14-17
+docs/blog/zh/theme/head.hbs
+  s_13a4e2e19165fb::t_9ae32aa05276a9 14-17
+docs/docs/en/src/README.md
+  s_13a4e2e19165fb::t_852759993c9245 68-76
+docs/docs/en/theme/head.hbs
+  s_13a4e2e19165fb::t_ad262e14f4750a 14-17
+docs/docs/zh/src/README.md
+  s_13a4e2e19165fb::t_aef0c217cd3f59 68-76
+docs/docs/zh/theme/head.hbs
+  s_13a4e2e19165fb::t_a97624e6efcae1 14-17
+docs/landing/index.html
+  s_13a4e2e19165fb::t_dca60ad16aee53 34-35
+docs/landing/llms-core.txt
+  s_13a4e2e19165fb::t_615bf09a628a60 79-87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "2d4fe15f4ac10e0d968feddb27ffcb559fb2b5a4",
+  "prompts": {},
+  "sessions": {
+    "s_13a4e2e19165fb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23629-c751-71c3-902c-71fb644d055b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}

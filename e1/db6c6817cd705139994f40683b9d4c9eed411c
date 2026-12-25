@@ -1,0 +1,80 @@
+.github/scripts/validate-doc-schemas.mjs
+  s_ec84f937458eb5::t_2f22bc98244b82 1-1358
+.github/scripts/validate-doc-schemas.test.mjs
+  s_ec84f937458eb5::t_31e6f7b1f793f1 1-633
+.github/workflows/maintenance.yml
+  s_ec84f937458eb5::t_bf86b4fcebbe7d 71-75
+docs/blog/en/theme/head.hbs
+  s_ec84f937458eb5::t_6bcedc6abac890 14,17-18,22,37,39-40,44-45,49-72,104-108,110-204,206-284,320-340,345,347
+docs/blog/zh/theme/head.hbs
+  s_ec84f937458eb5::t_66c6a55e036504 14,17-18,22,37,39-40,44-45,49-72,104-108,110-204,206-284,320-340,345,347
+docs/docs/en/src/resources/index_parameters.md
+  s_ec84f937458eb5::t_bfb0a258a7b5cc 1-7,10,12-17,19,21,23-35,37,39,41,47,49-51,58-74,77-83,86-156,158-171,173-184,186-188,194-202,207-214,216-225,227,229,233-247,252-259,261-278,281-295,298-305,307-317,319,321,323,330-338,343-346,348,350,354-356,358-374,379-387,389,391,395-403,407-430
+docs/docs/en/theme/head.hbs
+  s_ec84f937458eb5::t_ab252c91fd323f 14,17-18,22,37,39-40,44-45,49-72,104-108,110-204,206-284,320-340,345,347
+docs/docs/zh/src/resources/index_parameters.md
+  s_ec84f937458eb5::t_2a7b39f0ff8c11 1-7,10,12-17,19,21,23-35,37,39,41,47,49-51,58-74,77-83,86-156,158-171,173-184,186-188,194-202,207-214,216-225,227,229,233-247,252-259,261-278,281-295,298-305,307-317,319,321,323,330-338,343-346,348,350,354-356,358-374,379-387,389,391,395-403,407-430
+docs/docs/zh/theme/head.hbs
+  s_ec84f937458eb5::t_5395c31ee17355 14,17-18,22,37,39-40,44-45,49-72,104-108,110-204,206-284,320-340,345,347
+docs/schemas/README.md
+  s_ec84f937458eb5::t_937271f90486a9 1-65
+docs/schemas/brute_force.schema.json
+  s_ec84f937458eb5::t_988d821b127168 1-247
+docs/schemas/common.schema.json
+  s_ec84f937458eb5::t_9dc07ac3e4c749 1-228
+docs/schemas/hgraph.schema.json
+  s_ec84f937458eb5::t_648ec011579e15 1-1091
+docs/schemas/index-build.schema.json
+  s_ec84f937458eb5::t_ee16b689c3f9c9 1-98
+docs/schemas/index-search.schema.json
+  s_ec84f937458eb5::t_cc74d746f47480 1-64
+docs/schemas/ivf.schema.json
+  s_ec84f937458eb5::t_2b2878898250d8 1-488
+docs/schemas/lazy_hgraph.schema.json
+  s_ec84f937458eb5::t_1b0d44a9cc072b 1-81
+docs/schemas/pyramid.schema.json
+  s_ec84f937458eb5::t_622c4cc49bb8e4 1-742
+docs/schemas/simq.schema.json
+  s_ec84f937458eb5::t_aafc7719afae8d 1-287
+docs/schemas/sindi.schema.json
+  s_ec84f937458eb5::t_054c6c9f4ff14d 1-293
+docs/schemas/sindi_v2.schema.json
+  s_ec84f937458eb5::t_b93bff5376b174 1-312
+docs/schemas/warp.schema.json
+  s_ec84f937458eb5::t_15e70dcec9de36 1-92
+python/pyvsag/__init__.py
+  s_ec84f937458eb5::t_77646705ad9419 16-17,45-66
+python/pyvsag/cli.py
+  s_ec84f937458eb5::t_759023991a8e68 26,40-76,100-101
+python/setup.cfg
+  s_ec84f937458eb5::t_e3d20776bfbb11 46-47
+python/setup.py
+  s_ec84f937458eb5::t_065c0064667882 118-132
+skills/vsag-usage/SKILL.md
+  s_ec84f937458eb5::t_59d80bc272d7f7 1-193
+skills/vsag-usage/references/json-recipes.md
+  s_ec84f937458eb5::t_0cfdb589d49b22 1-423
+tests/python/test_skill_packaging.py
+  s_ec84f937458eb5::t_7daf5d3dd34b69 1-314
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "e1db6c6817cd705139994f40683b9d4c9eed411c",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_ec84f937458eb5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21169-17b1-78a1-bf37-95e59a1f9750",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}

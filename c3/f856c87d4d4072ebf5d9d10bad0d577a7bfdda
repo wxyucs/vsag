@@ -1,0 +1,38 @@
+docs/docs/en/src/api/index_class.md
+  s_0b1fd980ca1226::t_0deed8566e51a0 250
+docs/docs/en/src/resources/index_parameters.md
+  s_ec84f937458eb5::t_ff805342601b62 51
+docs/docs/zh/src/api/index_class.md
+  s_0b1fd980ca1226::t_9ba30d1fabf18d 243
+docs/docs/zh/src/resources/index_parameters.md
+  s_ec84f937458eb5::t_ebaabea1bc3061 47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "c3f856c87d4d4072ebf5d9d10bad0d577a7bfdda",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_0b1fd980ca1226": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28865-e603-7cd0-8d18-df14b488d405",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    },
+    "s_ec84f937458eb5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21169-17b1-78a1-bf37-95e59a1f9750",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}

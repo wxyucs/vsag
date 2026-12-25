@@ -1,0 +1,28 @@
+.github/workflows/nightly-ci.yml
+  s_946b446ec3a198::t_c8abef7103d066 730-731
+docs/agents/ci-routing.md
+  s_946b446ec3a198::t_94102688b12dc4 514,529-532
+tests/scripts/test_workflow_entries.py
+  s_946b446ec3a198::t_60dda39f33f084 347-361,363,365-366
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e9e7fe6a9a17ca09ef7d9839c6989f49a7085848",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_946b446ec3a198": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a216f5-cca9-7e31-a126-cf6d0d540eea",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}

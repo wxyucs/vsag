@@ -1,0 +1,20 @@
+CONTRIBUTING.md
+  h_15a780b3123207 78,118-141
+docs/agents/contribution-workflow.md
+  h_15a780b3123207 128-147
+docs/docs/en/src/development/contributing.md
+  h_15a780b3123207 36-44
+docs/docs/zh/src/development/contributing.md
+  h_15a780b3123207 21-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f1d353e5e1b505f633550a0ffb26d5daf5e96019",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}
