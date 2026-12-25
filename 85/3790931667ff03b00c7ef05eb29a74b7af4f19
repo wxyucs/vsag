@@ -1,0 +1,20 @@
+src/impl/searcher/parallel_searcher.cpp
+  h_15a780b3123207 320-339,342,477,488,604
+src/impl/thread_pool/default_thread_pool.cpp
+  h_15a780b3123207 20-21,150-160,170-178,184-188,203-205,230-232,247-278,288-290,296-298,313-315,453,520-525,538-539,548,553,575-578,583-594,676-680,684-689,736-741,745-749
+src/impl/thread_pool/default_thread_pool.h
+  h_15a780b3123207 78,82-87
+src/impl/thread_pool/default_thread_pool_test.cpp
+  h_15a780b3123207 21,65-119,512-586
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "853790931667ff03b00c7ef05eb29a74b7af4f19",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}
