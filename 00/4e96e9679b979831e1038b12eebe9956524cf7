@@ -1,0 +1,18 @@
+src/impl/thread_pool/default_thread_pool.cpp
+  h_15a780b3123207 710-711,757-759,761,850
+src/impl/thread_pool/default_thread_pool.h
+  h_15a780b3123207 36-41
+src/impl/thread_pool/default_thread_pool_test.cpp
+  h_15a780b3123207 587-641
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "004e96e9679b979831e1038b12eebe9956524cf7",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}

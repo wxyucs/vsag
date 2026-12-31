@@ -1,0 +1,22 @@
+.github/maintainers.json
+  s_3248531dc89b3e::t_ee40a6142cfb01 10-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "f84250dfeed7254ed3c2b85ce97c4b39b233d4ce",
+  "prompts": {},
+  "sessions": {
+    "s_3248531dc89b3e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a161c8-51a2-7a01-af0f-657cb33884e9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_ee40a6142cfb01": 1299
+  }
+}

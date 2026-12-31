@@ -1,0 +1,34 @@
+docs/docs/en/src/indexes/ivf.md
+  s_a02efd22019112::t_ea2324b51b81f0 276
+docs/docs/zh/src/indexes/ivf.md
+  s_a02efd22019112::t_2d3cfbe27f3df0 276
+docs/landing/llms-core.txt
+  s_a02efd22019112::t_7d3f3a3e6a1aa2 4539
+include/vsag/search_profile.h
+  s_a02efd22019112::t_926af451d8428c 76-78,167-168
+src/algorithm/ivf/ivf_score_ordered_search.cpp
+  s_a02efd22019112::t_ad56e38fb144a4 403-405
+tests/index/ivf/test_ivf_custom_distance.cpp
+  s_a02efd22019112::t_ad68bf95172185 189-191,197-201,203,220-229,239-261,1083-1086,1088-1089,1093-1094,1100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "5de2dc57c6b9612e932597e554d32611155b7579",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_a02efd22019112": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a0ed-099d-7881-aef8-b25b41444bbe",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}

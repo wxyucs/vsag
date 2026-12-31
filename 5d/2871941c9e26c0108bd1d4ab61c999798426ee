@@ -1,0 +1,14 @@
+README.md
+  h_15a780b3123207 3,52-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "5d2871941c9e26c0108bd1d4ab61c999798426ee",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}

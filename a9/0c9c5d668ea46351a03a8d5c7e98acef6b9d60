@@ -1,0 +1,14 @@
+src/impl/searcher/parallel_searcher.cpp
+  h_15a780b3123207 324,328,462-469
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "a90c9c5d668ea46351a03a8d5c7e98acef6b9d60",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+docs/docs/zh/src/indexes/ivf.md
+  s_a02efd22019112::t_c9c20ccaf947b1 91
+docs/landing/llms-core.txt
+  s_a02efd22019112::t_c848a0380eee62 46,74-75,131,1328,1333,2140,2232,2666,2671,3367,3960-3962,3971,3973,3976-3977,4569,4775,6827,7008,7171,8183,8661,8671-8674,8743-8746,9101,9278,9295,9302-9303
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "9ac5f3ff735076095219e0d639b16d7cd4c1d65f",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_a02efd22019112": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a0ed-099d-7881-aef8-b25b41444bbe",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_098dc450639f78": 51,
+    "t_2fcca3b7e44df7": 51,
+    "t_763bdaccac2ef1": 45,
+    "t_786a706994eea8": 50,
+    "t_a75ce8e98edbe6": 51,
+    "t_d5ce44d4f4598d": 51,
+    "t_ea09d1f2a3d954": 51,
+    "t_eb13bf1dd148c1": 45,
+    "t_fbb0239b17d81b": 51
+  }
+}

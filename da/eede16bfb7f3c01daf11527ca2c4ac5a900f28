@@ -1,0 +1,20 @@
+src/algorithm/hgraph/CMakeLists.txt
+  h_15a780b3123207 21-24
+src/algorithm/hgraph/hgraph.h
+  h_15a780b3123207 559-565
+src/algorithm/hgraph/hgraph_add_test.cpp
+  h_15a780b3123207 879-925
+src/algorithm/hgraph/hgraph_search.cpp
+  h_15a780b3123207 45-69,1201-1235,2045-2046,2089,2109-2116,2118-2122,2126-2128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "daeede16bfb7f3c01daf11527ca2c4ac5a900f28",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}

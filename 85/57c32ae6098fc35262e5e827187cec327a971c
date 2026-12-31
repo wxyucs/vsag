@@ -1,0 +1,30 @@
+src/algorithm/bruteforce/bruteforce.cpp
+  h_15a780b3123207 644-647,743-744,749,751-760,762-763,766-768
+src/algorithm/hgraph/hgraph_search.cpp
+  h_15a780b3123207 650-652
+src/algorithm/inner_index_interface.cpp
+  h_15a780b3123207 1023-1057,1067,1078,1091
+src/algorithm/ivf/centroid_router.h
+  h_15a780b3123207 22,135,142-149,152-164,254,260-267,270-282
+src/algorithm/ivf/ivf_search.cpp
+  h_15a780b3123207 61-110,430,475-482,484,515-517,638-640,980,982,1072-1073,1075-1083,1085,1097
+src/algorithm/pyramid/pyramid.cpp
+  h_15a780b3123207 4245-4246
+src/algorithm/simq/simq.cpp
+  h_15a780b3123207 1573,1576-1592
+src/impl/searcher/parallel_searcher.cpp
+  h_15a780b3123207 20,244-247,279-325,549
+src/impl/thread_pool/default_thread_pool_test.cpp
+  h_15a780b3123207 30,392-583
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "8557c32ae6098fc35262e5e827187cec327a971c",
+  "prompts": {},
+  "humans": {
+    "h_15a780b3123207": {
+      "author": "Xiangyu Wang <wxy407827@antgroup.com>"
+    }
+  }
+}
